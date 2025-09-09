@@ -1,0 +1,18 @@
+
+languages_game = "  programming \n languanges"
+print(len(languages_game))
+print(languages_game[0])
+print(languages_game[0: 10])
+print(languages_game)
+
+first_name = "david"
+latest_name = "ndayiringiye"
+print(latest_name.strip())
+full_name = f"{first_name[0].upper() + first_name[1 :]} {latest_name[0].title() + latest_name[1 :]}"
+print(full_name)
+
+car_details = 'beaute car shuold have quality vibes'
+print(car_details.find("te"))
+print(car_details.replace("car", "airplace"))
+print("car" in car_details)
+print("geme" not in car_details)
