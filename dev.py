@@ -16,3 +16,27 @@ print(car_details.find("te"))
 print(car_details.replace("car", "airplace"))
 print("car" in car_details)
 print("geme" not in car_details)
+
+temperature = 15
+if temperature <= 40 :
+   print("there has cold")
+elif temperature >= 20:
+   print("there has semi hots")
+else:
+    print("there has hotest")
+    
+    grades = [45, 67, 83,92]
+    
+    for grade in grades :
+        if grade >= 95:
+            print(f"awarded winner grade A {grade}")
+            
+        elif grade <= 80:
+           print(f"awarder second winer grade B {grade}")
+        elif grade <= 60 :
+            print(f"awarded third winner C {grade}")
+        elif grade <= 50:
+            print(f'you loose award keep it going up {grade}')
+        else:
+            print(f"you're unclassified {grade}")
+    
